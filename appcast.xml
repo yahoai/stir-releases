@@ -10,21 +10,5 @@
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/yahoai/stir-releases/releases/download/v2.0.0-1017/Stir-2.0.0-1017.dmg" length="4514923" type="application/octet-stream" sparkle:edSignature="Xt50O+ld52zS8us1zoWVyiEziEUAMSV3a1EYOn4ByPwsZ4ywERNTpXD7AO6CRZxSykWUHUZq69Peova3Cmv+Bw=="/>
         </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Tue, 01 Dec 2026 10:59:47 +0900</pubDate>
-            <sparkle:version>1016</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yahoai/stir-releases/releases/download/v1.6.0-1016/Stir-1.6.0-1016.dmg" length="4350266" type="application/octet-stream" sparkle:edSignature="E4STbii+L2eQ9OO3Cop1e60zJucPhMLPn6glW1nWGvmrXPl2f/f8ebyckj1VryfiTOOeg9kNv9tp2rADMSJMBw=="/>
-        </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Mon, 30 Nov 2026 13:57:32 +0900</pubDate>
-            <sparkle:version>1015</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/yahoai/stir-releases/releases/download/v1.6.0-1015/Stir-1.6.0-1015.dmg" length="4324685" type="application/octet-stream" sparkle:edSignature="FHiSM1WxnnZVsQ2iGpHXL1eIbra4fQNPHVRvknkzz25NCV1cJ7wwJhmUgnWquZzIIeJ7IO08QcgpMrMosFoCDg=="/>
-        </item>
     </channel>
 </rss>
